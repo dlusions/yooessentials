@@ -1,0 +1,17 @@
+{
+    "name": "fontawesome",
+    "title": "Font Awesome 5",
+    "icon": "${url:~yooessentials_url/modules/icon/collections/fontawesome/icon.svg}",
+    "package": "http://static.zoolanders.com/icons/fontawesome_5.15.4.zip",
+    "description": "Icons and social logos by Font Awesome, the web's most popular icon set.",
+    "groups": [
+        "regular",
+        "solid",
+        "brands"
+    ],
+    "version": "5.15.4",
+    "release": "August 8, 2021",
+    "license": "CC BY 4.0",
+    "url": "https://fontawesome.com",
+    "icons": 1611
+}

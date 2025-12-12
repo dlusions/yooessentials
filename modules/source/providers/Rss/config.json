@@ -1,0 +1,25 @@
+{
+    "name": "rss",
+    "title": "RSS",
+    "description": "Source based on a RSS feed.",
+    "group": "Structured Data",
+    "icon": "${url:~yooessentials_url/modules/source/providers/Rss/icon.svg}",
+    "endpoints": {
+        "presave": "yooessentials/source/rss"
+    },
+    "fields": {
+        "name": {
+            "label": "Name",
+            "description": "A name to identify this source.",
+            "attrs": {
+                "autofocus": true,
+                "placeholder": "RSS"
+            }
+        },
+        "url": {
+            "label": "URL",
+            "description": "The URL to the RSS feed."
+        },
+        "cache_default": "${yooessentials.source.fields.cache_default}"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "name": "yooessentials_access_user",
+    "title": "User",
+    "group": "site",
+    "collection": "User",
+    "description": "Validates against the current user.",
+    "icon": "${url:~yooessentials_url/modules/condition-wordpress/rules/User/assets/user.svg}",
+    "fields": {
+        "users": {
+            "label": "Selection",
+            "source": true,
+            "type": "textarea",
+            "attrs": {
+                "rows": 4,
+                "placeholder": "346\nusername"
+            },
+            "description": "The list of User id or usernames that the current user must match. Separate the entries with a comma and/or new line."
+        }
+    }
+}

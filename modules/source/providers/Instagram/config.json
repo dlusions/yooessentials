@@ -1,0 +1,31 @@
+{
+    "name": "instagram",
+    "title": "Instagram",
+    "description": "Source based on Instagram Personal account.",
+    "group": "Social Media",
+    "collection": "Instagram",
+    "collectionDescription": "Sources based on Instagram media.",
+    "icon": "${url:~yooessentials_url/modules/source/providers/Instagram/icon.svg}",
+    "endpoints": {
+        "presave": "yooessentials/source/instagram"
+    },
+    "fields": {
+        "name": {
+            "label": "Name",
+            "description": "A name to identify this source.",
+            "attrs": {
+                "autofocus": true,
+                "placeholder": "Instagram"
+            }
+        },
+        "account": {
+            "label": "Account",
+            "type": "yooessentials-connected-auth",
+            "connections": {
+                "instagrambasic": ["user_profile", "user_media"]
+            },
+            "description": "The Instagram account from which to create the source."
+        },
+        "cache_default": "${yooessentials.source.fields.cache_default_limited}"
+    }
+}
